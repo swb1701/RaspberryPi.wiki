@@ -2,6 +2,8 @@
 
 For using the Pi in conjunction with the Amazon Echo for voice control: [Amazon Echo Hue Bridge](https://github.com/armzilla/amazon-echo-ha-bridge)
 
+[Modified HueMulator.java example to control heyu](https://github.com/swb1701/RaspberryPi/blob/master/homeautomation/HueMulator.java)
+
 Heyu for sending X10 commands from the Pi: 
 [http://heyu.tanj.com/](http://heyu.tanj.com/)
 
