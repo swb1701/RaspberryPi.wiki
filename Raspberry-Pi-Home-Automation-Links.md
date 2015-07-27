@@ -4,7 +4,7 @@ For using the Pi in conjunction with the Amazon Echo for voice control: [Amazon 
 
 To build the above make sure you have maven installed.  Edit src/main/resources/application.properties and put your Pi's IP for upnp.  Then use "mvn spring-boot:run" to compile and run.  Then hit: http://yourpiname.local:8080/configurator.html to configure things.  Tell the Echo to discover devices and the changes will be picked up (if the Pi is on the same network).
 
-[Modified HueMulator.java example to control heyu](https://github.com/swb1701/RaspberryPi/blob/master/homeautomation/HueMulator.java)
+An example of modifying the HueMulator.java file: [Modified HueMulator.java example to control heyu](https://github.com/swb1701/RaspberryPi/blob/master/homeautomation/HueMulator.java).  Just modify this file in the bridge code and re-run with maven to build and deploy.
 
 Heyu for sending X10 commands from the Pi: 
 [http://heyu.tanj.com/](http://heyu.tanj.com/)
